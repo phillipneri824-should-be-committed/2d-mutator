@@ -71,6 +71,9 @@ For example, inspect the database with Python:
 python -c 'import sqlite3, sys; db = sqlite3.connect(sys.argv[1]); print(db.execute("SELECT COUNT(*) FROM assets").fetchone()[0]); print(*db.execute("SELECT source_path, archive_members, message FROM issues"), sep="\n")' "$WORK/catalog.sqlite"
 ```
 
+For read-only queries, schema details, and agent-oriented examples, see the
+[corpus database guide](CORPUS_DATABASE_GUIDE.md).
+
 ## Extract archives
 
 ```sh
