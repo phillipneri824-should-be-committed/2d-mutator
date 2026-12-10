@@ -1,94 +1,69 @@
 # Tiny Upscaling Model Shortlist
 
-Research snapshot: 2026-12-09. These are candidates for the
-[24-tile pilot](tiny-upscale-pilot.json), not verified winners. No new weights
-were downloaded or tested for this shortlist.
+Research snapshot: 2026-12-09. The intended outputs are for a commercial
+product. The [24-tile pilot](tiny-upscale-pilot.json) remains available, but
+**no pretrained pixel-art upscaler has been cleared for this purpose**.
+No new weights were downloaded or tested.
 
-All three candidates are native 2× PyTorch ESRGAN models. Their listed model
-licenses restrict commercial use, and their training materials include
-third-party copyrighted work. The model license, training-data rights, and
-rights in generated outputs are separate questions; the CC0 status of the
-input corpus does not settle them. OpenModelDB's license descriptions are
-community metadata and not legal advice. Check the actual model terms and
-provenance for the intended use before relying on any candidate.
+## Result: blocked on a suitable pretrained model
 
-**Decision gate:** Explicitly approve each model's intended use before
-downloading or running it. None is approved for download or use by this
-document. Do not treat private experimentation as approval for commercial
-production. If terms or provenance remain unclear, seek clarification from
-the rights holder or appropriate legal advice.
+The following 2× pixel-art models were investigated and rejected for this
+project because the listings specify noncommercial terms:
 
-## Candidates
+| Model and source | Channels | Listed model license | Reported training data |
+| --- | --- | --- | --- |
+| [Gen5 Alpha](https://openmodeldb.info/models/2x-Gen5-Alpha) | RGBA | CC-BY-NC-SA-4.0 | Gen 5 Pokémon sprites |
+| [FakeFaith Lite](https://openmodeldb.info/models/2x-FakeFaith-Lite) | RGB | CC-BY-NC-SA-4.0 | SpongeBob Season 11 frames |
+| [Faithful](https://openmodeldb.info/models/2x-Faithful) | RGB | CC-BY-NC-4.0 | Minecraft and Faithful 32×32 textures |
 
-### 1. Gen5 Alpha
+All three are PyTorch ESRGAN models. The listed weight sizes are 63.7 MB for
+Gen5 Alpha, 19.2 MB for FakeFaith Lite, and 63.7 MB for Faithful; these are
+not VRAM requirements. Compatibility, memory and runtime on the RTX 4080
+have not been measured. RGB models would need separate alpha handling.
 
-- **Source:** [OpenModelDB: 2x Gen5 Alpha](https://openmodeldb.info/models/2x-Gen5-Alpha),
-  by Joey, dated 2021-02-03. The page links to a `.pth` download on pCloud.
-- **Fit:** 2×, **RGBA**; specifically listed for pixel art with transparency.
-  Its native alpha handling makes it the strongest technical candidate for
-  the transparent sprites, though no output quality has been verified.
-- **Training:** The listing says 3,376 Gen 5 Pokémon sprites. Training-data
-  permissions and the model's tendency to reproduce recognizable elements
-  are not established. Review both before use.
-- **License:** Listed as **CC-BY-NC-SA-4.0**, with attribution, noncommercial,
-  and share-alike conditions. Commercial suitability requires a separate
-  decision; do not assume the model license settles output rights.
-- **Resources:** 64-feature, 23-block ESRGAN; listed weights are 63.7 MB.
-  VRAM and runtime on the RTX 4080 have not been measured. Intended as a
-  small-tile inference test, not training.
+These are not approved for download or use. A model's license, training-data
+rights, and rights in its outputs are distinct questions. OpenModelDB offers
+its own [license notes and disclaimer](https://openmodeldb.info/docs/licenses);
+its listings are community metadata, not proof of training-data permissions
+or legal advice.
 
-### 2. FakeFaith Lite
+The previously tested [PixelPerfectV4](https://openmodeldb.info/models/4x-PixelPerfectV4)
+is listed as WTFPL, but its training data is described only as random anime
+images. Its training-data rights and provenance are unverified, so its
+existing results are experimental references, not cleared commercial
+assets. Do not generate further results with it for this project unless the
+user approves after the provenance and intended use are resolved.
 
-- **Source:** [OpenModelDB: 2x FakeFaith Lite](https://openmodeldb.info/models/2x-FakeFaith-Lite),
-  by Joey, dated 2020-10-12. The page links to a `.pth` download.
-- **Fit:** 2×, **RGB**; described as an attempt to preserve a pixel-art style.
-  Its output quality on Tiny sprites is unknown. Alpha would require separate
-  handling and review of edges.
-- **Training:** The listing reports 24,110 SpongeBob Season 11 frames,
-  downscaled with nearest-neighbor for high- and low-resolution pairs.
-  Training-data permissions are not established; cartoon frames are also a
-  poor match for small game sprites.
-- **License:** Listed as **CC-BY-NC-SA-4.0**, with attribution, noncommercial,
-  and share-alike conditions. Intended use and output rights need review.
-- **Resources:** 32-feature, 12-block ESRGAN; listed weights are 19.2 MB.
-  Actual VRAM and runtime on the RTX 4080 have not been measured.
+For comparison, [PixelForge](https://github.com/Priyanshu-Singh-git/pixelforge)
+reports training on CC0 textures, but its code and weights are offered under
+PolyForm Noncommercial, and its author says pixel-art sprites are not yet
+handled. It is not a suitable commercially licensed pixel-art candidate.
 
-### 3. Faithful
+## Alternatives to investigate
 
-- **Source:** [OpenModelDB: 2x Faithful](https://openmodeldb.info/models/2x-Faithful),
-  by Joey, dated 2019-09-08. The page links to a `.pth` download on Google
-  Drive.
-- **Fit:** 2×, **RGB**; trained on paired 16×16 and 32×32 pixel-art
-  textures, making it relevant to the requested scale. Minecraft textures
-  differ from Tiny characters and props, so quality is uncertain. Alpha
-  would need separate handling and edge review.
-- **Training:** The listing reports 2,858 pairs using default Minecraft
-  1.13/1.14 resources and Faithful 32×32 textures. Permissions for the
-  historical training data are not established.
-- **License:** Listed as **CC-BY-NC-4.0**, with attribution and noncommercial
-  conditions. Intended use and output rights need review.
-- **Resources:** 64-feature, 23-block ESRGAN; listed weights are 63.7 MB.
-  Actual VRAM and runtime on the RTX 4080 have not been measured.
+- **Keep looking for a pretrained upscaler** whose weights and dependencies
+  permit the intended commercial use and whose training sources and any
+  pretraining are sufficiently documented. Verify rights and attribution
+  requirements independently; do not infer them from the code license alone.
+- **Non-AI baselines:** nearest-neighbor and potentially pixel-art scaling
+  algorithms can be evaluated locally. Check the license of any implementation
+  before integration. These can reshape edges but cannot reliably invent the
+  deliberate new detail the project wants.
+- **Create or commission 32×32 examples** using appropriately licensed art,
+  then investigate a model trained from scratch or with a vetted foundation.
+  Artificially downscaled pairs alone do not guarantee faithful new detail.
+- **Separate generation research:** [AMBER Pixel64 v0.3](https://github.com/DylanMartinLSC/amber-pixel64-model)
+  is a text-to-image model, **not an upscaler**. Its authors describe CC0
+  weights and training from scratch on a documented CC0/public-domain
+  [dataset](https://github.com/DylanMartinLSC/amber-pixel64). They also note
+  that source licensing relies on uploader claims and that the model can
+  reproduce training sprites closely. Its 64×64 outputs, style fidelity,
+  and suitability for this project are unverified; this is a possible later
+  investigation, not a 32×32 upscaling solution or a legal clearance.
 
-## Comparison implications
-
-- Weight file size is not a VRAM requirement. The GPU and existing optional
-  PyTorch/Spandrel setup are a plausible starting point for these small
-  inputs, but compatibility, minimum input sizes, memory, and runtime must be
-  checked with the actual approved files.
-- The current `compare-upscale` command only accepts 4× RGB models. Story 3
-  must add or use a separate path for native 2× RGB and RGBA inference.
-  Record alpha handling and compare all candidates on the same inputs.
-- Compare against nearest-neighbor and the existing 4×→2× PixelPerfectV4
-  baseline, not against one another alone. PixelPerfectV4's
-  [listing](https://openmodeldb.info/models/4x-PixelPerfectV4) identifies its
-  model license as WTFPL and its training set as random anime images;
-  training-data rights and suitability for production remain unverified.
-- No commercially cleared pixel-art candidate has been established by this
-  shortlist. If those terms are required, seek a model with verifiable
-  permissive terms and training provenance, obtain permission, or consider the
-  later adaptation/training alternatives. A baseline comparison is not proof
-  that any candidate is production-ready.
-
-Sources: model listings above and
-[OpenModelDB's license notes and disclaimer](https://openmodeldb.info/docs/licenses).
+Do not download a model or transmit source assets to an external service
+without explicit approval. Before Story 3 uses any model, document its
+weights and dependency terms, training and pretraining provenance, and
+intended use; obtain the user's approval. The existing GPU is a plausible
+test device, but compatibility, VRAM and runtime for any alternative remain
+unmeasured.
