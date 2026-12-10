@@ -10,6 +10,14 @@ listed, and keep the result of each story easy to review.
 Tiny Town, including characters, props, terrain, and three verified adjoining
 tile pairs.
 
+The selection and join evidence are recorded in
+[tiny-upscale-pilot.json](tiny-upscale-pilot.json). Paths are relative to the
+corpus root; verify the hashes before using them. The joins are drawn from
+Tiny Dungeon's original Tiled sample map, including one transparent object
+join. They do not test Tiny Town seams. In each pair, `first` is left or top
+and `second` is right or bottom. Map coordinates and source hashes are in the
+manifest.
+
 **Done when:**
 
 - A manifest identifies all 24 source paths, SHA-256 hashes, pack, and
