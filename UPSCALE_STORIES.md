@@ -29,8 +29,12 @@ manifest.
 
 ## 2. Shortlist pretrained models
 
-**Outcome:** A small set of promising candidates that can be compared with
-the existing nearest-neighbor and PixelPerfect baselines.
+**Outcome:** Suitable candidates for comparison, or a documented blocker and
+alternatives if none can be cleared.
+
+See [the model shortlist](UPSCALE_MODEL_SHORTLIST.md) for rejected candidates,
+provenance, and alternatives. The intended use is commercial; no suitable
+pretrained pixel-art upscaler has been cleared.
 
 **Done when:**
 
@@ -46,8 +50,8 @@ the existing nearest-neighbor and PixelPerfect baselines.
 
 **Depends on:** Stories 1 and 2.
 
-**Outcome:** Each selected model processes the same pilot set on the local
-GPU, alongside the existing baselines.
+**Outcome:** Each approved model processes the same pilot set on the local
+GPU, alongside the applicable baselines.
 
 **Done when:**
 
@@ -61,9 +65,11 @@ GPU, alongside the existing baselines.
 - Focused tests cover output dimensions, transparency handling, and refusal to
   overwrite or write into the corpus.
 
-The existing `compare-upscale` command and pilot results are useful baselines;
-extend or supplement them only as needed. A chaiNNer chain is an option if the
-same source-protection and reproducibility requirements are met.
+The existing PixelPerfect pilot results are historical experimental references,
+not cleared commercial assets. Do not run that model or other candidates
+unless the user approves after terms and provenance are resolved. Extend or
+supplement `compare-upscale` only as needed. A chaiNNer chain is an option if
+the same source-protection and reproducibility requirements are met.
 
 ## 4. Check adjoining tiles in context
 
