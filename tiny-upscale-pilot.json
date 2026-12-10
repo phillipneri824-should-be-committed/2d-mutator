@@ -1,0 +1,45 @@
+{
+  "description": "Fixed 16x16 pilot for the Tiny pack upscaling comparison.",
+  "source_paths": "Relative to the corpus root.",
+  "tiles": [
+    {"id": "dungeon-0001", "pack": "Tiny Dungeon", "subject": "upper wall corner", "source": "2D assets/Tiny Dungeon/Tiles/tile_0001.png", "sha256": "cd86d8a06512f6e1bb97110fdefc9dbbd64ea4d50e0c04158860d8420145c346"},
+    {"id": "dungeon-0002", "pack": "Tiny Dungeon", "subject": "upper wall edge", "source": "2D assets/Tiny Dungeon/Tiles/tile_0002.png", "sha256": "1bee42a448291ff9259c6afee8151478238d1c2f49e74f3323577e0110b8fc67"},
+    {"id": "dungeon-0040", "pack": "Tiny Dungeon", "subject": "stone wall", "source": "2D assets/Tiny Dungeon/Tiles/tile_0040.png", "sha256": "7541f8325e46dc4d5f0707819c0b6cbf48dab832727c2bca54a4380991b6cf10"},
+    {"id": "dungeon-0050", "pack": "Tiny Dungeon", "subject": "floor with edge shading", "source": "2D assets/Tiny Dungeon/Tiles/tile_0050.png", "sha256": "af45eaf5658a481cbf5645ed006ea59072e8bcdbe481b15a55204179d291f5c7"},
+    {"id": "dungeon-0051", "pack": "Tiny Dungeon", "subject": "floor with scattered detail", "source": "2D assets/Tiny Dungeon/Tiles/tile_0051.png", "sha256": "2c10663f36fbfef2638b018d8ed3c11f1e2e3c62fd63300b13e7aeb39273eb97"},
+    {"id": "dungeon-0063", "pack": "Tiny Dungeon", "subject": "shelf top", "source": "2D assets/Tiny Dungeon/Tiles/tile_0063.png", "sha256": "2c7d1a1fdf12a6cd37cfb82f9c38e18cfc8fe28963d1c33ab97379671cdd1aa4"},
+    {"id": "dungeon-0075", "pack": "Tiny Dungeon", "subject": "shelf lower section", "source": "2D assets/Tiny Dungeon/Tiles/tile_0075.png", "sha256": "5fd90e49d9be0c155f1e6a5cb08099fda486ea6fbb266be20b6b97614b96ddd1"},
+    {"id": "dungeon-0084", "pack": "Tiny Dungeon", "subject": "wizard character", "source": "2D assets/Tiny Dungeon/Tiles/tile_0084.png", "sha256": "b3909f80a29a0f18729f96a90ebe446ecaf26a195da633f2a6c3dd31f660821e"},
+    {"id": "dungeon-0086", "pack": "Tiny Dungeon", "subject": "bearded character", "source": "2D assets/Tiny Dungeon/Tiles/tile_0086.png", "sha256": "0606653ad07e177c06c9782c9fff4b1388c7b67865b6ab0e202f76e8e6f6bec8"},
+    {"id": "dungeon-0096", "pack": "Tiny Dungeon", "subject": "armored character", "source": "2D assets/Tiny Dungeon/Tiles/tile_0096.png", "sha256": "b8a0a9376c1c3398a059a1e3226e8f8d6839c1d73ac53ea37425340d762055fd"},
+    {"id": "dungeon-0108", "pack": "Tiny Dungeon", "subject": "ghost character", "source": "2D assets/Tiny Dungeon/Tiles/tile_0108.png", "sha256": "f15c964db469039861f70bdc75cc5b02ba9351eaa5d7421a85d028131eb12f4d"},
+    {"id": "dungeon-0116", "pack": "Tiny Dungeon", "subject": "blue potion", "source": "2D assets/Tiny Dungeon/Tiles/tile_0116.png", "sha256": "610de03ee2d2a7d452159a885707217ccb17c6c18444418d7f21496d76a65f76"},
+    {"id": "town-0000", "pack": "Tiny Town", "subject": "plain grass", "source": "2D assets/Tiny Town/Tiles/tile_0000.png", "sha256": "d4c692ef80ee97b3395b885ae07020d42a106683ff3650df240f8e972bd5a041"},
+    {"id": "town-0001", "pack": "Tiny Town", "subject": "grass with tufts", "source": "2D assets/Tiny Town/Tiles/tile_0001.png", "sha256": "cf3b3df8669e621af90944fb3155b15f13adf203dda464e6149d7318f3660713"},
+    {"id": "town-0002", "pack": "Tiny Town", "subject": "grass with flowers", "source": "2D assets/Tiny Town/Tiles/tile_0002.png", "sha256": "ea524c6974ad6203f46a3e68a360883d0d53dbbdaa237f6cd81ac6fd5be6ea7c"},
+    {"id": "town-0003", "pack": "Tiny Town", "subject": "orange tree top", "source": "2D assets/Tiny Town/Tiles/tile_0003.png", "sha256": "05ae1d16efd39ec9ec7315d8dba74f3aa85d4a75780f768cbca584dc96e1d2f2"},
+    {"id": "town-0012", "pack": "Tiny Town", "subject": "dirt and grass corner", "source": "2D assets/Tiny Town/Tiles/tile_0012.png", "sha256": "e1b87cceac398679e30d7cd4feecf4f40b8104515c255ed2d8e4fd4f868bb35c"},
+    {"id": "town-0024", "pack": "Tiny Town", "subject": "dirt and grass edge", "source": "2D assets/Tiny Town/Tiles/tile_0024.png", "sha256": "3ffd3954dfb28615d813744ec3b0638d46f0cd9376426329221b70128719282a"},
+    {"id": "town-0036", "pack": "Tiny Town", "subject": "dirt and grass lower corner", "source": "2D assets/Tiny Town/Tiles/tile_0036.png", "sha256": "87f81fe427117ff6fcee2cf40c1b30688e7bcea78cc2933c7354c9d985ffffac"},
+    {"id": "town-0048", "pack": "Tiny Town", "subject": "blue roof", "source": "2D assets/Tiny Town/Tiles/tile_0048.png", "sha256": "7362f4df34b78d83fa8960f193bc15a3efc392c9d5ae7b4e308647051353969a"},
+    {"id": "town-0072", "pack": "Tiny Town", "subject": "wooden building wall", "source": "2D assets/Tiny Town/Tiles/tile_0072.png", "sha256": "ff633e7a44d17849da050def1d96ebd431aa05147ac96938c3c5e1286d66b646"},
+    {"id": "town-0084", "pack": "Tiny Town", "subject": "window", "source": "2D assets/Tiny Town/Tiles/tile_0084.png", "sha256": "a652e2b1fbf1cff607f83db9c810a9fa65c794c55bebef5cb07658d960b6b219"},
+    {"id": "town-0117", "pack": "Tiny Town", "subject": "key", "source": "2D assets/Tiny Town/Tiles/tile_0117.png", "sha256": "d2be7fbb7b9c2a278dcbe2fc54af0e9f08e0f0c565c5f6f96cf44562deef0665"},
+    {"id": "town-0127", "pack": "Tiny Town", "subject": "axe", "source": "2D assets/Tiny Town/Tiles/tile_0127.png", "sha256": "22dc3bd37cc7419f14b51f81e7e2b26794a4143b239c35d9d4288d69dc987432"}
+  ],
+  "join_evidence": {
+    "map": "2D assets/Tiny Dungeon/Tiled/sampleMap.tmx",
+    "map_sha256": "fc545787837e2655c9d2078cc1b167df0d9ea2755f6ec3912c7987e8501339e3",
+    "tileset": "2D assets/Tiny Dungeon/Tiled/sampleSheet.tsx",
+    "tileset_sha256": "02f1b90cfdb37bcccddc83d074954272aaffd297ed4fabce7bb670f2f3f4be71",
+    "sheet": "2D assets/Tiny Dungeon/Tilemap/tilemap.png",
+    "sheet_sha256": "5653222ac495d89e942f9b636300759b3f38e85b26e9b888676f2e9ab834095a",
+    "coordinates": "Zero-based tile coordinates in the original map; x increases right, y increases down.",
+    "verification": "The original Tiled map places each pair as recorded without tile transforms. The tileset uses firstgid 1 and a 12-column, 16px sheet with 1px spacing; each selected PNG matches its corresponding sheet crop in RGBA."
+  },
+  "joins": [
+    {"id": "wall-corner-to-edge", "orientation": "horizontal", "first": "dungeon-0001", "second": "dungeon-0002", "layer": "Dungeon", "first_xy": [9, 0], "second_xy": [10, 0]},
+    {"id": "wall-to-floor", "orientation": "vertical", "first": "dungeon-0040", "second": "dungeon-0050", "layer": "Dungeon", "first_xy": [11, 1], "second_xy": [11, 2]},
+    {"id": "shelf-sections", "orientation": "vertical", "first": "dungeon-0063", "second": "dungeon-0075", "layer": "Objects", "first_xy": [13, 1], "second_xy": [13, 2]}
+  ]
+}
