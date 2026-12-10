@@ -32,6 +32,10 @@ manifest.
 **Outcome:** A small set of promising candidates that can be compared with
 the existing nearest-neighbor and PixelPerfect baselines.
 
+See [the model shortlist](UPSCALE_MODEL_SHORTLIST.md) for candidates,
+provenance, limitations, and the approval gate. All three shortlisted models
+have noncommercial model terms; none has been approved for download or use.
+
 **Done when:**
 
 - Up to three pixel-art candidates are documented, prioritizing native 2×
