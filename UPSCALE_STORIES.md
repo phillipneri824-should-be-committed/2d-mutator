@@ -33,8 +33,8 @@ manifest.
 alternatives if none can be cleared.
 
 See [the model shortlist](UPSCALE_MODEL_SHORTLIST.md) for rejected candidates,
-provenance, and alternatives. The intended use is commercial; no suitable
-pretrained pixel-art upscaler has been cleared.
+an unverified general-image model lead, and alternatives. The intended use is
+commercial; no suitable pretrained pixel-art upscaler has been cleared.
 
 **Done when:**
 
