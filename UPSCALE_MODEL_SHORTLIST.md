@@ -39,7 +39,7 @@ reports training on CC0 textures, but its code and weights are offered under
 PolyForm Noncommercial, and its author says pixel-art sprites are not yet
 handled. It is not a suitable commercially licensed pixel-art candidate.
 
-## Further lead: 2xPublic RealPLKSR pretrain
+## Rejected lead: 2xPublic RealPLKSR pretrain
 
 The [2xPublic RealPLKSR pretrain release](https://github.com/Phhofm/models/releases/tag/2xPublic_realplksr_dysample_layernorm_pretrain)
 by Philip Hofmann is a native 2× general-image upscaler, **not a pixel-art
@@ -58,7 +58,8 @@ training lineage and source-image rights with the author before treating the
 model as cleared. The release card and configuration also describe a
 training workflow that may have additional dependency terms.
 
-This is a plausible *experimental* lead, not a vetted recommendation:
+The user rejected this general-image lead as unsuitable for the project's
+needs. Reasons to be cautious include:
 
 - The release provides `.pth` and `.safetensors` weights of roughly 30 MB.
   The locally installed Spandrel 0.4.2 has code for RealPLKSR, DySample and
@@ -76,8 +77,7 @@ This is a plausible *experimental* lead, not a vetted recommendation:
   lineage remains unverified. Here `nn` means no added training noise, not
   a guarantee of nearest-neighbor downsampling.
 
-Neither variant is approved or downloaded. Confirm the provenance and obtain
-the user's approval before using either for the commercial project.
+Neither variant is approved or downloaded.
 
 ## Alternatives to investigate
 
