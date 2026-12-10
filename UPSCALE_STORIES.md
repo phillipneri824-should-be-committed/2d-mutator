@@ -71,6 +71,25 @@ unless the user approves after terms and provenance are resolved. Extend or
 supplement `compare-upscale` only as needed. A chaiNNer chain is an option if
 the same source-protection and reproducibility requirements are met.
 
+### Non-AI experiment
+
+The 24-tile pilot was also compared locally using nearest-neighbor, Scale2x
+and Scale2xSFX from [ScaleNx](https://pypi.org/project/ScaleNx/) 2026.8.6.34
+(Unlicense). The experiment script, input and output hashes, and previews
+are stored with its outputs in the separate work directory; no scaler was
+added as a project dependency. Fully transparent RGB was normalized before
+processing; scaling operated on RGBA pixels.
+
+All 72 results were verified as 32×32 RGBA PNGs using only normalized input
+RGBA values.
+Both Scale2x variants changed 23 of 24 tiles and changed the alpha silhouette
+on nine, compared with nearest-neighbor. For the three Dungeon pairs, scaling
+each tile independently produced the same pixels as scaling the pair together
+for all methods; this does not establish that the joins are visually acceptable
+or cover Town seams. The variants reshape existing pixels rather than inventing
+new design detail. User review is still needed before treating either as
+suitable or expanding to full packs; the AI comparison remains blocked.
+
 ## 4. Check adjoining tiles in context
 
 **Depends on:** Stories 1 and 3.
