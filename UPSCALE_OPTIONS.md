@@ -7,6 +7,8 @@ while retaining their character and keeping originals untouched.
 
 ## Step 1 — Test pretrained models
 
+The actionable breakdown is in [Tiny Upscaling Pilot Stories](UPSCALE_STORIES.md).
+
 1. **Prepare a pilot:** Select 24 tiles from Tiny Dungeon and Tiny Town:
    characters, props, terrain, and three verified adjoining tile pairs.
    Record source paths and hashes.
