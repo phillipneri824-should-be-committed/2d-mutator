@@ -39,6 +39,46 @@ reports training on CC0 textures, but its code and weights are offered under
 PolyForm Noncommercial, and its author says pixel-art sprites are not yet
 handled. It is not a suitable commercially licensed pixel-art candidate.
 
+## Rejected lead: 2xPublic RealPLKSR pretrain
+
+The [2xPublic RealPLKSR pretrain release](https://github.com/Phhofm/models/releases/tag/2xPublic_realplksr_dysample_layernorm_pretrain)
+by Philip Hofmann is a native 2× general-image upscaler, **not a pixel-art
+model**. Its release lists Apache-2.0 for the model and reports a training
+set of 4,297 tiles selected from over 56,000 images described as public
+domain or CC0. The author's [validation dataset card](https://huggingface.co/datasets/Phips/PSISRD_val125)
+describes the PSISRD training dataset as CC0. These are author claims, not
+an independent audit of individual images or their rights.
+
+The released
+[training configuration](https://github.com/Phhofm/models/releases/download/2xPublic_realplksr_dysample_layernorm_pretrain/2xPublic_realplksr_dysample_layernorm_pretrain.yml)
+has the generator pretrain path commented out and no explicit resume state,
+but its command uses `--auto_resume`; this does not establish the full run
+history or prove that no other pretrained weights were used. Confirm the
+training lineage and source-image rights with the author before treating the
+model as cleared. The release card and configuration also describe a
+training workflow that may have additional dependency terms.
+
+The user rejected this general-image lead as unsuitable for the project's
+needs. Reasons to be cautious include:
+
+- The release provides `.pth` and `.safetensors` weights of roughly 30 MB.
+  The locally installed Spandrel 0.4.2 has code for RealPLKSR, DySample and
+  LayerNorm with RGB input and output, but the actual weights, minimum input
+  size, GPU memory, and runtime have not been tested. RGB inference would
+  need separate alpha handling.
+- It was trained on general imagery rather than Tiny-style pixel art; crisp
+  16×16 sprites and added 32×32 detail may not be well served. It should be
+  compared against nearest-neighbor and judged visually, not assumed to
+  outperform it.
+- The author's [real_nn release](https://github.com/Phhofm/models/releases/tag/2xPublic_realplksr_dysample_layernorm_real_nn)
+  also lists Apache-2.0 and public-domain training imagery, but its
+  [configuration](https://github.com/Phhofm/models/releases/download/2xPublic_realplksr_dysample_layernorm_real_nn/2xPublic_realplksr_dysample_layernorm_real_nn.yml)
+  names an earlier GAN checkpoint as its pretrain. That checkpoint's complete
+  lineage remains unverified. Here `nn` means no added training noise, not
+  a guarantee of nearest-neighbor downsampling.
+
+Neither variant is approved or downloaded.
+
 ## Alternatives to investigate
 
 - **Keep looking for a pretrained upscaler** whose weights and dependencies

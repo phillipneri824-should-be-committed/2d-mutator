@@ -32,9 +32,9 @@ manifest.
 **Outcome:** Suitable candidates for comparison, or a documented blocker and
 alternatives if none can be cleared.
 
-See [the model shortlist](UPSCALE_MODEL_SHORTLIST.md) for rejected candidates,
-provenance, and alternatives. The intended use is commercial; no suitable
-pretrained pixel-art upscaler has been cleared.
+See [the model shortlist](UPSCALE_MODEL_SHORTLIST.md) for rejected candidates
+and alternatives. The intended use is commercial; no suitable pretrained
+pixel-art upscaler has been cleared.
 
 **Done when:**
 
